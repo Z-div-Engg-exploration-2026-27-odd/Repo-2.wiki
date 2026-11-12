@@ -5,7 +5,7 @@ The virtual implementation of the Fire Detection Bot involves designing and simu
 <img width="1600" height="1146" alt="image" src="https://github.com/user-attachments/assets/97aefc97-07f2-415a-baaf-7cba6771e3a5" />
 <img width="1156" height="1600" alt="image" src="https://github.com/user-attachments/assets/3b5433b0-b5cf-4655-9b48-af1428d0a5e6" />
 <img width="1600" height="1136" alt="image" src="https://github.com/user-attachments/assets/b8233d0a-5ee2-4d5d-bd79-000f3f56d0ea" />
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/21e65b00-3000-49e8-809e-b287c7d31b17" />
-## 6.4 **Circuit Diagram:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/21e65b00-3000-49e8-809e-b287c7d31b17
+Circuit Diagram:
 <img width="1264" height="843" alt="WhatsApp Image 2026-11-12 at 11 41 44 AM" src="https://github.com/user-attachments/assets/e2335a7c-7956-4fa4-a09f-285f3ead19a2" />
 
