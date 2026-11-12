@@ -1,3 +1,5 @@
+Introduction:
+The virtual implementation of the Fire Detection Bot involves designing and simulating the bot using software before developing the actual physical model. The 3D model is created using Onshape, where different components such as the base, robotic arm, wheels, sensors, servo motors and water nozzle are designed and assembled. The virtual model helps us understand the structure, working mechanism and movement of the bot. It also helps identify design errors and make necessary modifications before physical implementation.
 <img width="1600" height="1146" alt="image" src="https://github.com/user-attachments/assets/d763b132-7383-4064-b62c-a31db5bac356" />
 <img width="1600" height="1146" alt="image" src="https://github.com/user-attachments/assets/97aefc97-07f2-415a-baaf-7cba6771e3a5" />
 <img width="1156" height="1600" alt="image" src="https://github.com/user-attachments/assets/3b5433b0-b5cf-4655-9b48-af1428d0a5e6" />
